@@ -36,7 +36,7 @@ accessModel:
   - authentication
   - security
   - sandbox
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/first-citizens-bancshares.png
 access: 3rd-Party
@@ -387,6 +387,16 @@ common:
     url: https://www.firstcitizens.com/terms-of-use
   - type: PrivacyPolicy
     url: https://www.firstcitizens.com/privacy
+  - type: UsageTerms
+    url: terms/first-citizens-bancshares-terms-of-service.yml
+  - type: DataProcessing
+    url: privacy/first-citizens-bancshares-privacy-policy.yml
+  - type: Eligibility
+    url: eligibility/first-citizens-bancshares-eligibility.yml
+  - type: AIPreferences
+    url: ai-preferences/first-citizens-bancshares-ai-preferences.yml
+  - type: DataLicense
+    url: data-license/first-citizens-bancshares-data-license.yml
 maintainers:
   - FN: Kin Lane
     email: kin@apievangelist.com
